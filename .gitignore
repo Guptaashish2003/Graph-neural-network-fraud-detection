@@ -1,0 +1,75 @@
+# =====================
+#  Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+.env/
+.env.bak/
+.venv/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# .csv
+*.csv
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.cache
+pytest_cache/
+
+# Django / Flask stuff (ignore if not needed)
+instance/
+*.log
+
+# Matplotlib cache
+matplotlibrc
+~/.matplotlib/
+mpl_config/
+
+# VS Code
+.vscode/
+.history/
+
+# MyPy / Pylance
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Python vs code temp
+.python-version
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Local environment variables
+*.env.local
+*.env.dev
+*.env.prod
+
+# Logs
+*.log
+logs/
